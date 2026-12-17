@@ -16,7 +16,7 @@ It is part of the Budapest Transit Delays project, which collects the BKK realti
 
 ## Why
 
-The EU's MMTIS regulation (2017/1926) names NeTEx for timetable data and SIRI for realtime data published on the national access points. Many operators publish GTFS and GTFS Realtime instead. This tool shows the mapping between the two worlds on real data, with every decision written down and every output checked against the schemas.
+The EU's MMTIS regulation (2017/1926, as amended by 2024/490) names NeTEx for timetable data and SIRI for realtime data published on the national access points. Another format is accepted if it can be proven fully compatible and interoperable with them, for example through automatic converters and validators. Many operators publish GTFS and GTFS Realtime instead. This tool shows the mapping between the two worlds on real data, with every decision written down and every output checked against the schemas.
 
 ## Example
 

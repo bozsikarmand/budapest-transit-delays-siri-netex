@@ -16,7 +16,7 @@ A Budapest Transit Delays projekt része, amely a BKK valós idejű adatait gyű
 
 ## Miért
 
-Az EU MMTIS-rendelete (2017/1926) a nemzeti hozzáférési pontokon közzétett menetrendi adatokhoz a NeTEx-et, a valós idejű adatokhoz a SIRI-t nevezi meg. Sok szolgáltató ehelyett GTFS-t és GTFS Realtime-ot közöl. Az eszköz valós adaton mutatja meg a két világ közötti megfeleltetést: minden döntés le van írva, és minden kimenet át van ellenőrizve a sémákkal.
+Az EU MMTIS-rendelete (2017/1926, a 2024/490-es módosítással) a nemzeti hozzáférési pontokon közzétett menetrendi adatokhoz a NeTEx-et, a valós idejű adatokhoz a SIRI-t nevezi meg. Más formátum akkor fogadható el, ha bizonyíthatóan teljesen kompatibilis és átjárható velük, például automatikus konverterrel és validátorral. Sok szolgáltató ehelyett GTFS-t és GTFS Realtime-ot közöl. Az eszköz valós adaton mutatja meg a két világ közötti megfeleltetést: minden döntés le van írva, és minden kimenet át van ellenőrizve a sémákkal.
 
 ## Példa
 
