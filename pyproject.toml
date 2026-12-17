@@ -1,0 +1,43 @@
+[project]
+name = "siri-netex"
+version = "0.1.0"
+description = "Convert GTFS and GTFS Realtime to NeTEx and SIRI, validated against the official XSDs"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gtfs-realtime-bindings>=3.0.0",
+    "lxml>=6.2.1",
+]
+
+[project.scripts]
+siri-netex = "siri_netex.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+    "types-protobuf>=7.36.2.20261217",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests"]
+
+[[tool.mypy.overrides]]
+module = ["lxml", "lxml.*", "google.transit", "google.transit.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

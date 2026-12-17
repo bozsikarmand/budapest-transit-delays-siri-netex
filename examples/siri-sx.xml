@@ -1,0 +1,205 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Siri xmlns="http://www.siri.org.uk/siri" version="2.2">
+  <ServiceDelivery>
+    <ResponseTimestamp>2026-12-01T10:30:00+01:00</ResponseTimestamp>
+    <ProducerRef>BKK</ProducerRef>
+    <SituationExchangeDelivery version="2.2">
+      <ResponseTimestamp>2026-12-01T10:30:00+01:00</ResponseTimestamp>
+      <Situations>
+        <PtSituationElement>
+          <CreationTime>2026-12-01T10:30:00+01:00</CreationTime>
+          <ParticipantRef>BKK</ParticipantRef>
+          <SituationNumber>bkkinfo-153774</SituationNumber>
+          <Source>
+            <SourceType>feed</SourceType>
+          </Source>
+          <Progress>open</Progress>
+          <ValidityPeriod>
+            <StartTime>2026-12-04T16:04:00+01:00</StartTime>
+            <EndTime>2026-12-04T20:51:00+01:00</EndTime>
+          </ValidityPeriod>
+          <AlertCause>unknown</AlertCause>
+          <Summary xml:lang="en">service changes</Summary>
+          <Summary xml:lang="hu">egyéb változás</Summary>
+          <Description xml:lang="en">Christmas Tram runs on the route of tram line 47 on Fridays between 16:00 and 20:50.
+Regular fares apply.</Description>
+          <Description xml:lang="hu">Fényvillamos közlekedik péntekenként a 47-es villamos vonalán 16 óra és 20:50 között.
+A Fényvillamos normál díjszabással vehető igénybe.</Description>
+          <InfoLinks>
+            <InfoLink>
+              <Uri>https://bkk.hu/bkk-info#!t=bkkinfo&amp;d=today&amp;i=bkkinfo153774</Uri>
+            </InfoLink>
+          </InfoLinks>
+          <Affects>
+            <Networks>
+              <AffectedNetwork>
+                <AffectedLine>
+                  <LineRef>F3470</LineRef>
+                </AffectedLine>
+              </AffectedNetwork>
+            </Networks>
+          </Affects>
+          <Consequences>
+            <Consequence>
+              <Condition>unknown</Condition>
+            </Consequence>
+          </Consequences>
+        </PtSituationElement>
+        <PtSituationElement>
+          <CreationTime>2026-12-01T10:30:00+01:00</CreationTime>
+          <ParticipantRef>BKK</ParticipantRef>
+          <SituationNumber>bkkinfo-154230</SituationNumber>
+          <Source>
+            <SourceType>feed</SourceType>
+          </Source>
+          <Progress>open</Progress>
+          <ValidityPeriod>
+            <StartTime>2026-11-30T14:49:00+01:00</StartTime>
+          </ValidityPeriod>
+          <AlertCause>technicalProblem</AlertCause>
+          <Summary xml:lang="en">currently no barrier-free access is available to Budafoki út / Dombóvári út stop</Summary>
+          <Summary xml:lang="hu">Budafoki út / Dombóvári út megálló akadálymentesen nem érhető el</Summary>
+          <Description xml:lang="en">Tram 1 currently no barrier-free access is available to Budafoki út / Dombóvári út stop .</Description>
+          <Description xml:lang="hu">Az 1-es villamos a Budafoki út / Dombóvári út megállónál akadálymentesen nem érhető el.</Description>
+          <InfoLinks>
+            <InfoLink>
+              <Uri>https://bkk.hu/bkk-info#!t=bkkinfo&amp;d=today&amp;i=bkkinfo154230</Uri>
+            </InfoLink>
+          </InfoLinks>
+          <Affects>
+            <Networks>
+              <AffectedNetwork>
+                <AffectedLine>
+                  <LineRef>3010</LineRef>
+                  <StopPoints>
+                    <AffectedStopPoint>
+                      <StopPointRef>066453</StopPointRef>
+                      <StopPointName>Budafoki út / Dombóvári út</StopPointName>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>066454</StopPointRef>
+                      <StopPointName>Budafoki út / Dombóvári út</StopPointName>
+                    </AffectedStopPoint>
+                  </StopPoints>
+                </AffectedLine>
+              </AffectedNetwork>
+            </Networks>
+          </Affects>
+          <Consequences>
+            <Consequence>
+              <Condition>undefinedStatus</Condition>
+            </Consequence>
+          </Consequences>
+        </PtSituationElement>
+        <PtSituationElement>
+          <CreationTime>2026-12-01T10:30:00+01:00</CreationTime>
+          <ParticipantRef>BKK</ParticipantRef>
+          <SituationNumber>bkkinfo-153650</SituationNumber>
+          <Source>
+            <SourceType>feed</SourceType>
+          </Source>
+          <Progress>open</Progress>
+          <ValidityPeriod>
+            <StartTime>2026-12-06T11:40:00+01:00</StartTime>
+            <EndTime>2026-12-06T14:20:00+01:00</EndTime>
+          </ValidityPeriod>
+          <AlertCause>demonstration</AlertCause>
+          <Summary xml:lang="en">does not operate between Szent Gellért tér - Műegyetem M and Deák Ferenc tér M</Summary>
+          <Summary xml:lang="hu">nem közlekedik a Szent Gellért tér - Műegyetem M és a Deák Ferenc tér M között</Summary>
+          <Description xml:lang="en">Tram 47 and 49 does not operate between Szent Gellért tér - Műegyetem M and Deák Ferenc tér M. We recommend the use of bus 107 and 133E, metro M2 and M4.</Description>
+          <Description xml:lang="hu">A 47-es és a 49-es villamos a Batthyány térig közlekedik, a Szent Gellért tér - Műegyetem M és a Deák Ferenc tér M között nem jár. A 107-es és a 133E autóbusz, illetve az M2-es és az M4-es metró igénybevételét ajánljuk.</Description>
+          <InfoLinks>
+            <InfoLink>
+              <Uri>https://bkk.hu/bkk-info#!t=bkkinfo&amp;d=today&amp;i=bkkinfo153650</Uri>
+            </InfoLink>
+          </InfoLinks>
+          <Affects>
+            <Networks>
+              <AffectedNetwork>
+                <AffectedLine>
+                  <LineRef>3470</LineRef>
+                  <StopPoints>
+                    <AffectedStopPoint>
+                      <StopPointRef>008591</StopPointRef>
+                      <StopPointName>Szent Gellért tér - Műegyetem M</StopPointName>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>F00922</StopPointRef>
+                      <StopPointName>Fővám tér M</StopPointName>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>F01006</StopPointRef>
+                      <StopPointName>Kálvin tér M</StopPointName>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>F01013</StopPointRef>
+                      <StopPointName>Astoria M</StopPointName>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>007884</StopPointRef>
+                      <StopPointName>Deák Ferenc tér M</StopPointName>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>F01012</StopPointRef>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>F01005</StopPointRef>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>F00921</StopPointRef>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>008590</StopPointRef>
+                    </AffectedStopPoint>
+                  </StopPoints>
+                </AffectedLine>
+                <AffectedLine>
+                  <LineRef>3490</LineRef>
+                  <StopPoints>
+                    <AffectedStopPoint>
+                      <StopPointRef>008591</StopPointRef>
+                      <StopPointName>Szent Gellért tér - Műegyetem M</StopPointName>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>F00922</StopPointRef>
+                      <StopPointName>Fővám tér M</StopPointName>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>F01006</StopPointRef>
+                      <StopPointName>Kálvin tér M</StopPointName>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>F01013</StopPointRef>
+                      <StopPointName>Astoria M</StopPointName>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>007884</StopPointRef>
+                      <StopPointName>Deák Ferenc tér M</StopPointName>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>F01012</StopPointRef>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>F01005</StopPointRef>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>F00921</StopPointRef>
+                    </AffectedStopPoint>
+                    <AffectedStopPoint>
+                      <StopPointRef>008590</StopPointRef>
+                    </AffectedStopPoint>
+                  </StopPoints>
+                </AffectedLine>
+              </AffectedNetwork>
+            </Networks>
+          </Affects>
+          <Consequences>
+            <Consequence>
+              <Condition>noService</Condition>
+            </Consequence>
+          </Consequences>
+        </PtSituationElement>
+      </Situations>
+    </SituationExchangeDelivery>
+  </ServiceDelivery>
+</Siri>

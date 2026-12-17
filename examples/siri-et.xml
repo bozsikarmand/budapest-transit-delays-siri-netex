@@ -1,0 +1,2860 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Siri xmlns="http://www.siri.org.uk/siri" version="2.2">
+  <ServiceDelivery>
+    <ResponseTimestamp>2026-12-01T10:30:00+01:00</ResponseTimestamp>
+    <ProducerRef>BKK</ProducerRef>
+    <EstimatedTimetableDelivery version="2.2">
+      <ResponseTimestamp>2026-12-01T10:30:00+01:00</ResponseTimestamp>
+      <EstimatedJourneyVersionFrame>
+        <RecordedAtTime>2026-12-01T10:30:00+01:00</RecordedAtTime>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T09:11:04+01:00</RecordedAtTime>
+          <LineRef>3010</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D21718100</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>1</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>F00569</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Bécsi út / Vörösvári út</StopPointName>
+              <AimedDepartureTime>2026-12-01T11:11:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:11:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00587</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Óbudai rendelőintézet</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:13:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:13:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:13:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:13:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00615</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Flórián tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:14:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:14:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:14:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:14:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00629</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Szentlélek tér H</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:15:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:15:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:15:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:15:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02528</StopPointRef>
+              <Order>5</Order>
+              <StopPointName>Népfürdő utca / Árpád híd</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:17:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:17:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:17:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:17:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02600</StopPointRef>
+              <Order>6</Order>
+              <StopPointName>Göncz Árpád városközpont M</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:19:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:19:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:19:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:19:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02643</StopPointRef>
+              <Order>7</Order>
+              <StopPointName>Honvédkórház</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:20:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:20:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02596</StopPointRef>
+              <Order>8</Order>
+              <StopPointName>Lehel utca / Róbert Károly körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:21:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:21:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02632</StopPointRef>
+              <Order>9</Order>
+              <StopPointName>Vágány utca / Róbert Károly körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:23:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:23:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02894</StopPointRef>
+              <Order>10</Order>
+              <StopPointName>Kacsóh Pongrác út</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:24:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:24:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02923</StopPointRef>
+              <Order>11</Order>
+              <StopPointName>Erzsébet királyné útja, aluljáró</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:25:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:25:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02979</StopPointRef>
+              <Order>12</Order>
+              <StopPointName>Ajtósi Dürer sor</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:27:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:27:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02731</StopPointRef>
+              <Order>13</Order>
+              <StopPointName>Zugló vasútállomás</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:28:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:28:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02744</StopPointRef>
+              <Order>14</Order>
+              <StopPointName>Egressy út / Hungária körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:30:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:30:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01322</StopPointRef>
+              <Order>15</Order>
+              <StopPointName>Puskás Ferenc Stadion M</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:33:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:33:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01329</StopPointRef>
+              <Order>16</Order>
+              <StopPointName>Hős utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:34:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:34:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008262</StopPointRef>
+              <Order>17</Order>
+              <StopPointName>Hidegkuti Nándor Stadion</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:36:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:36:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008148</StopPointRef>
+              <Order>18</Order>
+              <StopPointName>Kőbányai út / Könyves Kálmán körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:38:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:38:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008146</StopPointRef>
+              <Order>19</Order>
+              <StopPointName>Vajda Péter utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:39:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:39:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01286</StopPointRef>
+              <Order>20</Order>
+              <StopPointName>Népliget M</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:41:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:41:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01498</StopPointRef>
+              <Order>21</Order>
+              <StopPointName>Albert Flórián út</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:42:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:42:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01503</StopPointRef>
+              <Order>22</Order>
+              <StopPointName>Ferencváros vá. - Málenkij Robot Eh.</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:44:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:44:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008152</StopPointRef>
+              <Order>23</Order>
+              <StopPointName>Mester utca / Könyves Kálmán körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:46:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:46:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008155</StopPointRef>
+              <Order>24</Order>
+              <StopPointName>Közvágóhíd H</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:48:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:48:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066451</StopPointRef>
+              <Order>25</Order>
+              <StopPointName>Infopark</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:50:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:50:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066453</StopPointRef>
+              <Order>26</Order>
+              <StopPointName>Budafoki út / Dombóvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:51:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:51:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066455</StopPointRef>
+              <Order>27</Order>
+              <StopPointName>Hauszmann Alajos utca / Szerémi út</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:53:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:53:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066457</StopPointRef>
+              <Order>28</Order>
+              <StopPointName>Hengermalom út / Szerémi út</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:54:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:54:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066459</StopPointRef>
+              <Order>29</Order>
+              <StopPointName>Etele út / Fehérvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:56:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:56:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>099629</StopPointRef>
+              <Order>30</Order>
+              <StopPointName>Bikás park M</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:58:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:58:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>099631</StopPointRef>
+              <Order>31</Order>
+              <StopPointName>Bártfai utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:59:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:59:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>099633</StopPointRef>
+              <Order>32</Order>
+              <StopPointName>Kelenföld vasútállomás M</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:00:00+01:00</AimedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T10:17:17+01:00</RecordedAtTime>
+          <LineRef>3010</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D21718101</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>1</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>F00569</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Bécsi út / Vörösvári út</StopPointName>
+              <AimedDepartureTime>2026-12-01T11:17:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:17:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00587</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Óbudai rendelőintézet</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:19:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:19:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:19:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:19:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00615</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Flórián tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:20:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:20:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:20:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:20:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00629</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Szentlélek tér H</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:21:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:21:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:21:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:21:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02528</StopPointRef>
+              <Order>5</Order>
+              <StopPointName>Népfürdő utca / Árpád híd</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:23:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:23:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:23:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:23:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02600</StopPointRef>
+              <Order>6</Order>
+              <StopPointName>Göncz Árpád városközpont M</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:25:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:25:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:25:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:25:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02643</StopPointRef>
+              <Order>7</Order>
+              <StopPointName>Honvédkórház</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:26:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:26:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02596</StopPointRef>
+              <Order>8</Order>
+              <StopPointName>Lehel utca / Róbert Károly körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:27:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:27:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02632</StopPointRef>
+              <Order>9</Order>
+              <StopPointName>Vágány utca / Róbert Károly körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:29:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:29:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02894</StopPointRef>
+              <Order>10</Order>
+              <StopPointName>Kacsóh Pongrác út</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:30:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:30:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02923</StopPointRef>
+              <Order>11</Order>
+              <StopPointName>Erzsébet királyné útja, aluljáró</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:31:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:31:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02979</StopPointRef>
+              <Order>12</Order>
+              <StopPointName>Ajtósi Dürer sor</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:33:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:33:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02731</StopPointRef>
+              <Order>13</Order>
+              <StopPointName>Zugló vasútállomás</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:34:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:34:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02744</StopPointRef>
+              <Order>14</Order>
+              <StopPointName>Egressy út / Hungária körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:36:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:36:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01322</StopPointRef>
+              <Order>15</Order>
+              <StopPointName>Puskás Ferenc Stadion M</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:39:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:39:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01329</StopPointRef>
+              <Order>16</Order>
+              <StopPointName>Hős utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:40:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:40:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008262</StopPointRef>
+              <Order>17</Order>
+              <StopPointName>Hidegkuti Nándor Stadion</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:42:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:42:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008148</StopPointRef>
+              <Order>18</Order>
+              <StopPointName>Kőbányai út / Könyves Kálmán körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:44:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:44:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008146</StopPointRef>
+              <Order>19</Order>
+              <StopPointName>Vajda Péter utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:45:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:45:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01286</StopPointRef>
+              <Order>20</Order>
+              <StopPointName>Népliget M</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:47:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:47:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01498</StopPointRef>
+              <Order>21</Order>
+              <StopPointName>Albert Flórián út</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:48:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:48:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01503</StopPointRef>
+              <Order>22</Order>
+              <StopPointName>Ferencváros vá. - Málenkij Robot Eh.</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:50:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:50:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008152</StopPointRef>
+              <Order>23</Order>
+              <StopPointName>Mester utca / Könyves Kálmán körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:52:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:52:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008155</StopPointRef>
+              <Order>24</Order>
+              <StopPointName>Közvágóhíd H</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:54:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:54:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066451</StopPointRef>
+              <Order>25</Order>
+              <StopPointName>Infopark</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:56:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:56:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066453</StopPointRef>
+              <Order>26</Order>
+              <StopPointName>Budafoki út / Dombóvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:57:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:57:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066455</StopPointRef>
+              <Order>27</Order>
+              <StopPointName>Hauszmann Alajos utca / Szerémi út</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:59:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:59:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066457</StopPointRef>
+              <Order>28</Order>
+              <StopPointName>Hengermalom út / Szerémi út</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:00:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:00:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066459</StopPointRef>
+              <Order>29</Order>
+              <StopPointName>Etele út / Fehérvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:02:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:02:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>099629</StopPointRef>
+              <Order>30</Order>
+              <StopPointName>Bikás park M</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:04:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:04:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>099631</StopPointRef>
+              <Order>31</Order>
+              <StopPointName>Bártfai utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:05:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:05:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>099633</StopPointRef>
+              <Order>32</Order>
+              <StopPointName>Kelenföld vasútállomás M</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:06:00+01:00</AimedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T10:17:02+01:00</RecordedAtTime>
+          <LineRef>3010</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D21718111</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>1</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>F00569</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Bécsi út / Vörösvári út</StopPointName>
+              <AimedDepartureTime>2026-12-01T12:17:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T12:17:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00587</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Óbudai rendelőintézet</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:19:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T12:19:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:19:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T12:19:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00615</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Flórián tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:20:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T12:20:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:20:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T12:20:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00629</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Szentlélek tér H</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:21:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T12:21:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:21:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T12:21:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02528</StopPointRef>
+              <Order>5</Order>
+              <StopPointName>Népfürdő utca / Árpád híd</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:23:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T12:23:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:23:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T12:23:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02600</StopPointRef>
+              <Order>6</Order>
+              <StopPointName>Göncz Árpád városközpont M</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:25:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T12:25:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:25:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T12:25:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02643</StopPointRef>
+              <Order>7</Order>
+              <StopPointName>Honvédkórház</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:26:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:26:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02596</StopPointRef>
+              <Order>8</Order>
+              <StopPointName>Lehel utca / Róbert Károly körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:27:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:27:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02632</StopPointRef>
+              <Order>9</Order>
+              <StopPointName>Vágány utca / Róbert Károly körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:29:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:29:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02894</StopPointRef>
+              <Order>10</Order>
+              <StopPointName>Kacsóh Pongrác út</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:30:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:30:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02923</StopPointRef>
+              <Order>11</Order>
+              <StopPointName>Erzsébet királyné útja, aluljáró</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:31:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:31:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02979</StopPointRef>
+              <Order>12</Order>
+              <StopPointName>Ajtósi Dürer sor</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:33:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:33:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02731</StopPointRef>
+              <Order>13</Order>
+              <StopPointName>Zugló vasútállomás</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:34:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:34:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02744</StopPointRef>
+              <Order>14</Order>
+              <StopPointName>Egressy út / Hungária körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:36:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:36:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01322</StopPointRef>
+              <Order>15</Order>
+              <StopPointName>Puskás Ferenc Stadion M</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:39:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:39:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01329</StopPointRef>
+              <Order>16</Order>
+              <StopPointName>Hős utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:40:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:40:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008262</StopPointRef>
+              <Order>17</Order>
+              <StopPointName>Hidegkuti Nándor Stadion</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:42:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:42:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008148</StopPointRef>
+              <Order>18</Order>
+              <StopPointName>Kőbányai út / Könyves Kálmán körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:44:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:44:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008146</StopPointRef>
+              <Order>19</Order>
+              <StopPointName>Vajda Péter utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:45:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:45:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01286</StopPointRef>
+              <Order>20</Order>
+              <StopPointName>Népliget M</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:47:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:47:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01498</StopPointRef>
+              <Order>21</Order>
+              <StopPointName>Albert Flórián út</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:48:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:48:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01503</StopPointRef>
+              <Order>22</Order>
+              <StopPointName>Ferencváros vá. - Málenkij Robot Eh.</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:50:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:50:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008152</StopPointRef>
+              <Order>23</Order>
+              <StopPointName>Mester utca / Könyves Kálmán körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:52:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:52:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008155</StopPointRef>
+              <Order>24</Order>
+              <StopPointName>Közvágóhíd H</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:54:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:54:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066451</StopPointRef>
+              <Order>25</Order>
+              <StopPointName>Infopark</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:56:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:56:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066453</StopPointRef>
+              <Order>26</Order>
+              <StopPointName>Budafoki út / Dombóvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:57:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:57:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066455</StopPointRef>
+              <Order>27</Order>
+              <StopPointName>Hauszmann Alajos utca / Szerémi út</StopPointName>
+              <AimedArrivalTime>2026-12-01T12:59:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T12:59:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066457</StopPointRef>
+              <Order>28</Order>
+              <StopPointName>Hengermalom út / Szerémi út</StopPointName>
+              <AimedArrivalTime>2026-12-01T13:00:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T13:00:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066459</StopPointRef>
+              <Order>29</Order>
+              <StopPointName>Etele út / Fehérvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T13:02:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T13:02:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>099629</StopPointRef>
+              <Order>30</Order>
+              <StopPointName>Bikás park M</StopPointName>
+              <AimedArrivalTime>2026-12-01T13:04:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T13:04:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>099631</StopPointRef>
+              <Order>31</Order>
+              <StopPointName>Bártfai utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T13:05:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T13:05:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>099633</StopPointRef>
+              <Order>32</Order>
+              <StopPointName>Kelenföld vasútállomás M</StopPointName>
+              <AimedArrivalTime>2026-12-01T13:06:00+01:00</AimedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T09:35:54+01:00</RecordedAtTime>
+          <LineRef>3010</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D2171811565</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>1</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <VehicleRef>4886</VehicleRef>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>F00569</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Bécsi út / Vörösvári út</StopPointName>
+              <AimedDepartureTime>2026-12-01T08:41:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:40:49+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00587</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Óbudai rendelőintézet</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:43:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T08:42:41+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:43:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:42:55+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00615</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Flórián tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:44:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T08:44:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:44:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:44:24+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00629</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Szentlélek tér H</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:45:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T08:45:12+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:45:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:45:37+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02528</StopPointRef>
+              <Order>5</Order>
+              <StopPointName>Népfürdő utca / Árpád híd</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:47:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T08:47:23+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:47:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:47:41+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02600</StopPointRef>
+              <Order>6</Order>
+              <StopPointName>Göncz Árpád városközpont M</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:49:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T08:48:39+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:49:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:50:14+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02643</StopPointRef>
+              <Order>7</Order>
+              <StopPointName>Honvédkórház</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:50:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:50:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02596</StopPointRef>
+              <Order>8</Order>
+              <StopPointName>Lehel utca / Róbert Károly körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:51:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:51:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02632</StopPointRef>
+              <Order>9</Order>
+              <StopPointName>Vágány utca / Róbert Károly körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:53:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:53:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02894</StopPointRef>
+              <Order>10</Order>
+              <StopPointName>Kacsóh Pongrác út</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:54:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:54:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02923</StopPointRef>
+              <Order>11</Order>
+              <StopPointName>Erzsébet királyné útja, aluljáró</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:56:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:56:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02979</StopPointRef>
+              <Order>12</Order>
+              <StopPointName>Ajtósi Dürer sor</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:58:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:58:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02731</StopPointRef>
+              <Order>13</Order>
+              <StopPointName>Zugló vasútállomás</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:59:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:59:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02744</StopPointRef>
+              <Order>14</Order>
+              <StopPointName>Egressy út / Hungária körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:01:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:01:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01322</StopPointRef>
+              <Order>15</Order>
+              <StopPointName>Puskás Ferenc Stadion M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:04:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:04:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01329</StopPointRef>
+              <Order>16</Order>
+              <StopPointName>Hős utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:05:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:05:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008262</StopPointRef>
+              <Order>17</Order>
+              <StopPointName>Hidegkuti Nándor Stadion</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:07:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:07:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008148</StopPointRef>
+              <Order>18</Order>
+              <StopPointName>Kőbányai út / Könyves Kálmán körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:09:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:09:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008146</StopPointRef>
+              <Order>19</Order>
+              <StopPointName>Vajda Péter utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:10:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:10:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01286</StopPointRef>
+              <Order>20</Order>
+              <StopPointName>Népliget M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:12:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:12:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01498</StopPointRef>
+              <Order>21</Order>
+              <StopPointName>Albert Flórián út</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:13:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:13:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01503</StopPointRef>
+              <Order>22</Order>
+              <StopPointName>Ferencváros vá. - Málenkij Robot Eh.</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:15:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:15:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008152</StopPointRef>
+              <Order>23</Order>
+              <StopPointName>Mester utca / Könyves Kálmán körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:17:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:17:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008155</StopPointRef>
+              <Order>24</Order>
+              <StopPointName>Közvágóhíd H</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:19:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:19:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066451</StopPointRef>
+              <Order>25</Order>
+              <StopPointName>Infopark</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:21:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:21:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066453</StopPointRef>
+              <Order>26</Order>
+              <StopPointName>Budafoki út / Dombóvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:22:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:22:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066455</StopPointRef>
+              <Order>27</Order>
+              <StopPointName>Hauszmann Alajos utca / Szerémi út</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:24:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:24:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066457</StopPointRef>
+              <Order>28</Order>
+              <StopPointName>Hengermalom út / Szerémi út</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:25:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:25:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066459</StopPointRef>
+              <Order>29</Order>
+              <StopPointName>Etele út / Fehérvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:27:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:27:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>099629</StopPointRef>
+              <Order>30</Order>
+              <StopPointName>Bikás park M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:29:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:29:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>099631</StopPointRef>
+              <Order>31</Order>
+              <StopPointName>Bártfai utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:30:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:30:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>099633</StopPointRef>
+              <Order>32</Order>
+              <StopPointName>Kelenföld vasútállomás M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:31:00+01:00</AimedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T10:21:05+01:00</RecordedAtTime>
+          <LineRef>3010</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D2171811958</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>1</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <VehicleRef>7366</VehicleRef>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>099634</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Kelenföld vasútállomás M</StopPointName>
+              <AimedDepartureTime>2026-12-01T09:46:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:46:11+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>099632</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Bártfai utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:47:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:47:25+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:47:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:47:44+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>099630</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Bikás park M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:48:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:48:20+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:48:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:48:38+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066460</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Etele út / Fehérvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:50:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:50:11+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:50:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:50:29+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066458</StopPointRef>
+              <Order>5</Order>
+              <StopPointName>Hengermalom út / Szerémi út</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:52:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:52:14+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:52:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:52:37+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066456</StopPointRef>
+              <Order>6</Order>
+              <StopPointName>Hauszmann Alajos utca / Szerémi út</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:53:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:53:27+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:53:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:53:46+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066454</StopPointRef>
+              <Order>7</Order>
+              <StopPointName>Budafoki út / Dombóvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:55:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:55:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>066452</StopPointRef>
+              <Order>8</Order>
+              <StopPointName>Infopark</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:56:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:56:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008265</StopPointRef>
+              <Order>9</Order>
+              <StopPointName>Közvágóhíd H</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:58:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:58:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008153</StopPointRef>
+              <Order>10</Order>
+              <StopPointName>Mester utca / Könyves Kálmán körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:00:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:00:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01502</StopPointRef>
+              <Order>11</Order>
+              <StopPointName>Ferencváros vá. - Málenkij Robot Eh.</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:01:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:01:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01499</StopPointRef>
+              <Order>12</Order>
+              <StopPointName>Albert Flórián út</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:03:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:03:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008286</StopPointRef>
+              <Order>13</Order>
+              <StopPointName>Népliget M</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:05:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:05:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008147</StopPointRef>
+              <Order>14</Order>
+              <StopPointName>Vajda Péter utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:06:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:06:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008149</StopPointRef>
+              <Order>15</Order>
+              <StopPointName>Kőbányai út / Könyves Kálmán körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:08:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:08:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01275</StopPointRef>
+              <Order>16</Order>
+              <StopPointName>Hidegkuti Nándor Stadion</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:10:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:10:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01328</StopPointRef>
+              <Order>17</Order>
+              <StopPointName>Hős utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:12:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:12:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01323</StopPointRef>
+              <Order>18</Order>
+              <StopPointName>Puskás Ferenc Stadion M</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:15:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:15:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02743</StopPointRef>
+              <Order>19</Order>
+              <StopPointName>Egressy út / Hungária körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:16:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:16:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02732</StopPointRef>
+              <Order>20</Order>
+              <StopPointName>Zugló vasútállomás</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:18:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:18:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02980</StopPointRef>
+              <Order>21</Order>
+              <StopPointName>Ajtósi Dürer sor</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:19:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:19:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02924</StopPointRef>
+              <Order>22</Order>
+              <StopPointName>Erzsébet királyné útja, aluljáró</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:20:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:20:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02893</StopPointRef>
+              <Order>23</Order>
+              <StopPointName>Kacsóh Pongrác út</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:21:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:21:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02631</StopPointRef>
+              <Order>24</Order>
+              <StopPointName>Vágány utca / Róbert Károly körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:22:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:22:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02597</StopPointRef>
+              <Order>25</Order>
+              <StopPointName>Lehel utca / Róbert Károly körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:24:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:24:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02642</StopPointRef>
+              <Order>26</Order>
+              <StopPointName>Honvédkórház</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:26:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:26:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02578</StopPointRef>
+              <Order>27</Order>
+              <StopPointName>Göncz Árpád városközpont M</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:27:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:27:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02527</StopPointRef>
+              <Order>28</Order>
+              <StopPointName>Népfürdő utca / Árpád híd</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:29:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:29:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00626</StopPointRef>
+              <Order>29</Order>
+              <StopPointName>Szentlélek tér H</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:31:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:31:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00614</StopPointRef>
+              <Order>30</Order>
+              <StopPointName>Flórián tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:32:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:32:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00586</StopPointRef>
+              <Order>31</Order>
+              <StopPointName>Óbudai rendelőintézet</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:34:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:34:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00569</StopPointRef>
+              <Order>32</Order>
+              <StopPointName>Bécsi út / Vörösvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:36:00+01:00</AimedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T09:25:11+01:00</RecordedAtTime>
+          <LineRef>3470</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D26927125</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>47</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <VehicleRef>4504</VehicleRef>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>F04405</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Városház tér</StopPointName>
+              <AimedDepartureTime>2026-12-01T08:43:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:43:24+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F04397</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Savoyai Jenő tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:44:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T08:44:35+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:44:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:44:37+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F04382</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Leányka utcai lakótelep</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:45:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T08:45:38+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:45:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:45:41+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01905</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Budafoki elágazás</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:46:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T08:46:54+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:46:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:46:56+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02029</StopPointRef>
+              <Order>5</Order>
+              <StopPointName>Budafok kocsiszín</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:49:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T08:49:17+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:49:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:49:24+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02024</StopPointRef>
+              <Order>6</Order>
+              <StopPointName>Fonyód utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:49:30+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T08:50:08+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:49:30+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:50:26+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02019</StopPointRef>
+              <Order>7</Order>
+              <StopPointName>Albertfalva utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:50:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:50:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02017</StopPointRef>
+              <Order>8</Order>
+              <StopPointName>Albertfalva kitérő</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:52:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:52:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02014</StopPointRef>
+              <Order>9</Order>
+              <StopPointName>Andor utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:54:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:54:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02241</StopPointRef>
+              <Order>10</Order>
+              <StopPointName>Kalotaszeg utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:55:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:55:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02009</StopPointRef>
+              <Order>11</Order>
+              <StopPointName>Etele út / Fehérvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:57:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:57:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02003</StopPointRef>
+              <Order>12</Order>
+              <StopPointName>Hauszmann Alajos utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:58:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:58:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02239</StopPointRef>
+              <Order>13</Order>
+              <StopPointName>Csonka János tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:00:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:00:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01999</StopPointRef>
+              <Order>14</Order>
+              <StopPointName>Újbuda-központ M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:02:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:02:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02194</StopPointRef>
+              <Order>15</Order>
+              <StopPointName>Móricz Zsigmond körtér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:04:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:04:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02149</StopPointRef>
+              <Order>16</Order>
+              <StopPointName>Gárdonyi tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:06:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:06:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008591</StopPointRef>
+              <Order>17</Order>
+              <StopPointName>Szent Gellért tér - Műegyetem M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:08:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:08:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00922</StopPointRef>
+              <Order>18</Order>
+              <StopPointName>Fővám tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:11:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:11:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01006</StopPointRef>
+              <Order>19</Order>
+              <StopPointName>Kálvin tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:12:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:12:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01013</StopPointRef>
+              <Order>20</Order>
+              <StopPointName>Astoria M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:14:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:14:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>007884</StopPointRef>
+              <Order>21</Order>
+              <StopPointName>Deák Ferenc tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:16:00+01:00</AimedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T09:32:52+01:00</RecordedAtTime>
+          <LineRef>3470</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D26927129</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>47</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <VehicleRef>4503</VehicleRef>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>F04405</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Városház tér</StopPointName>
+              <AimedDepartureTime>2026-12-01T08:50:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:52:09+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F04397</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Savoyai Jenő tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:51:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T08:53:02+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:51:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:53:22+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F04382</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Leányka utcai lakótelep</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:52:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T08:54:07+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:52:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:54:25+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01905</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Budafoki elágazás</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:53:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T08:55:27+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:53:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:55:45+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02029</StopPointRef>
+              <Order>5</Order>
+              <StopPointName>Budafok kocsiszín</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:56:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T08:57:44+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:56:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:58:05+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02024</StopPointRef>
+              <Order>6</Order>
+              <StopPointName>Fonyód utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:56:30+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T08:58:35+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:56:30+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:58:49+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02019</StopPointRef>
+              <Order>7</Order>
+              <StopPointName>Albertfalva utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:57:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:57:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02017</StopPointRef>
+              <Order>8</Order>
+              <StopPointName>Albertfalva kitérő</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:59:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:59:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02014</StopPointRef>
+              <Order>9</Order>
+              <StopPointName>Andor utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:01:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:01:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02241</StopPointRef>
+              <Order>10</Order>
+              <StopPointName>Kalotaszeg utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:02:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:02:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02009</StopPointRef>
+              <Order>11</Order>
+              <StopPointName>Etele út / Fehérvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:04:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:04:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02003</StopPointRef>
+              <Order>12</Order>
+              <StopPointName>Hauszmann Alajos utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:05:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:05:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02239</StopPointRef>
+              <Order>13</Order>
+              <StopPointName>Csonka János tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:07:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:07:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01999</StopPointRef>
+              <Order>14</Order>
+              <StopPointName>Újbuda-központ M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:09:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:09:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02194</StopPointRef>
+              <Order>15</Order>
+              <StopPointName>Móricz Zsigmond körtér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:11:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:11:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02149</StopPointRef>
+              <Order>16</Order>
+              <StopPointName>Gárdonyi tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:13:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:13:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008591</StopPointRef>
+              <Order>17</Order>
+              <StopPointName>Szent Gellért tér - Műegyetem M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:15:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:15:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00922</StopPointRef>
+              <Order>18</Order>
+              <StopPointName>Fővám tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:18:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:18:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01006</StopPointRef>
+              <Order>19</Order>
+              <StopPointName>Kálvin tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:19:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:19:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01013</StopPointRef>
+              <Order>20</Order>
+              <StopPointName>Astoria M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:21:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:21:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>007884</StopPointRef>
+              <Order>21</Order>
+              <StopPointName>Deák Ferenc tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:23:00+01:00</AimedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T09:36:38+01:00</RecordedAtTime>
+          <LineRef>3470</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D26927133</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>47</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <VehicleRef>4511</VehicleRef>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>F04405</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Városház tér</StopPointName>
+              <AimedDepartureTime>2026-12-01T08:58:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:01:55+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F04397</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Savoyai Jenő tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T08:59:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:02:52+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T08:59:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:02:54+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F04382</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Leányka utcai lakótelep</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:00:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:03:52+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:00:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:04:09+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01905</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Budafoki elágazás</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:01:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:05:19+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:01:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:05:20+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02029</StopPointRef>
+              <Order>5</Order>
+              <StopPointName>Budafok kocsiszín</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:04:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:07:46+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:04:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:07:52+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02024</StopPointRef>
+              <Order>6</Order>
+              <StopPointName>Fonyód utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:04:30+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:08:35+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:04:30+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:08:40+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02019</StopPointRef>
+              <Order>7</Order>
+              <StopPointName>Albertfalva utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:05:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:05:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02017</StopPointRef>
+              <Order>8</Order>
+              <StopPointName>Albertfalva kitérő</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:07:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:07:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02014</StopPointRef>
+              <Order>9</Order>
+              <StopPointName>Andor utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:09:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:09:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02241</StopPointRef>
+              <Order>10</Order>
+              <StopPointName>Kalotaszeg utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:10:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:10:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02009</StopPointRef>
+              <Order>11</Order>
+              <StopPointName>Etele út / Fehérvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:12:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:12:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02003</StopPointRef>
+              <Order>12</Order>
+              <StopPointName>Hauszmann Alajos utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:13:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:13:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02239</StopPointRef>
+              <Order>13</Order>
+              <StopPointName>Csonka János tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:15:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:15:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01999</StopPointRef>
+              <Order>14</Order>
+              <StopPointName>Újbuda-központ M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:17:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:17:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02194</StopPointRef>
+              <Order>15</Order>
+              <StopPointName>Móricz Zsigmond körtér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:19:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:19:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02149</StopPointRef>
+              <Order>16</Order>
+              <StopPointName>Gárdonyi tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:21:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:21:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008591</StopPointRef>
+              <Order>17</Order>
+              <StopPointName>Szent Gellért tér - Műegyetem M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:23:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:23:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00922</StopPointRef>
+              <Order>18</Order>
+              <StopPointName>Fővám tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:26:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:26:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01006</StopPointRef>
+              <Order>19</Order>
+              <StopPointName>Kálvin tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:27:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:27:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01013</StopPointRef>
+              <Order>20</Order>
+              <StopPointName>Astoria M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:29:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:29:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>007884</StopPointRef>
+              <Order>21</Order>
+              <StopPointName>Deák Ferenc tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:31:00+01:00</AimedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T09:53:28+01:00</RecordedAtTime>
+          <LineRef>3470</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D26927137</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>47</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <VehicleRef>4473</VehicleRef>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>F04405</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Városház tér</StopPointName>
+              <AimedDepartureTime>2026-12-01T09:06:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:14:49+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F04397</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Savoyai Jenő tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:07:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:15:48+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:07:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:16:07+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F04382</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Leányka utcai lakótelep</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:08:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:17:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:08:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:17:36+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01905</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Budafoki elágazás</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:09:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:18:57+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:09:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:19:20+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02029</StopPointRef>
+              <Order>5</Order>
+              <StopPointName>Budafok kocsiszín</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:12:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:21:44+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:12:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:22:06+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02024</StopPointRef>
+              <Order>6</Order>
+              <StopPointName>Fonyód utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:12:30+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:22:35+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:12:30+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:23:14+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02019</StopPointRef>
+              <Order>7</Order>
+              <StopPointName>Albertfalva utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:13:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:13:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02017</StopPointRef>
+              <Order>8</Order>
+              <StopPointName>Albertfalva kitérő</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:14:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:14:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02014</StopPointRef>
+              <Order>9</Order>
+              <StopPointName>Andor utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:16:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:16:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02241</StopPointRef>
+              <Order>10</Order>
+              <StopPointName>Kalotaszeg utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:17:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:17:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02009</StopPointRef>
+              <Order>11</Order>
+              <StopPointName>Etele út / Fehérvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:19:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:19:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02003</StopPointRef>
+              <Order>12</Order>
+              <StopPointName>Hauszmann Alajos utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:20:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:20:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02239</StopPointRef>
+              <Order>13</Order>
+              <StopPointName>Csonka János tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:22:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:22:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01999</StopPointRef>
+              <Order>14</Order>
+              <StopPointName>Újbuda-központ M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:24:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:24:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02194</StopPointRef>
+              <Order>15</Order>
+              <StopPointName>Móricz Zsigmond körtér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:26:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:26:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02149</StopPointRef>
+              <Order>16</Order>
+              <StopPointName>Gárdonyi tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:28:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:28:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008591</StopPointRef>
+              <Order>17</Order>
+              <StopPointName>Szent Gellért tér - Műegyetem M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:30:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:30:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00922</StopPointRef>
+              <Order>18</Order>
+              <StopPointName>Fővám tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:32:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:32:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01006</StopPointRef>
+              <Order>19</Order>
+              <StopPointName>Kálvin tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:33:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:33:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01013</StopPointRef>
+              <Order>20</Order>
+              <StopPointName>Astoria M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:35:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:35:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>007884</StopPointRef>
+              <Order>21</Order>
+              <StopPointName>Deák Ferenc tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:37:00+01:00</AimedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T09:29:17+01:00</RecordedAtTime>
+          <LineRef>3470</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D26927197</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>47</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>F04405</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Városház tér</StopPointName>
+              <AimedDepartureTime>2026-12-01T10:29:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:29:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F04397</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Savoyai Jenő tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:30:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T10:30:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:30:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:30:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F04382</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Leányka utcai lakótelep</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:31:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T10:31:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:31:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:31:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01905</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Budafoki elágazás</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:32:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T10:32:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:32:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:32:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02029</StopPointRef>
+              <Order>5</Order>
+              <StopPointName>Budafok kocsiszín</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:35:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T10:35:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:35:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:35:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02024</StopPointRef>
+              <Order>6</Order>
+              <StopPointName>Fonyód utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:35:30+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T10:35:30+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:35:30+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:35:30+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02019</StopPointRef>
+              <Order>7</Order>
+              <StopPointName>Albertfalva utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:36:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:36:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02017</StopPointRef>
+              <Order>8</Order>
+              <StopPointName>Albertfalva kitérő</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:37:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:37:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02014</StopPointRef>
+              <Order>9</Order>
+              <StopPointName>Andor utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:39:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:39:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02241</StopPointRef>
+              <Order>10</Order>
+              <StopPointName>Kalotaszeg utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:40:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:40:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02009</StopPointRef>
+              <Order>11</Order>
+              <StopPointName>Etele út / Fehérvári út</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:42:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:42:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02003</StopPointRef>
+              <Order>12</Order>
+              <StopPointName>Hauszmann Alajos utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:43:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:43:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02239</StopPointRef>
+              <Order>13</Order>
+              <StopPointName>Csonka János tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:45:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:45:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01999</StopPointRef>
+              <Order>14</Order>
+              <StopPointName>Újbuda-központ M</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:47:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:47:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02194</StopPointRef>
+              <Order>15</Order>
+              <StopPointName>Móricz Zsigmond körtér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:49:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:49:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F02149</StopPointRef>
+              <Order>16</Order>
+              <StopPointName>Gárdonyi tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:51:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:51:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>008591</StopPointRef>
+              <Order>17</Order>
+              <StopPointName>Szent Gellért tér - Műegyetem M</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:53:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:53:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00922</StopPointRef>
+              <Order>18</Order>
+              <StopPointName>Fővám tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:55:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:55:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01006</StopPointRef>
+              <Order>19</Order>
+              <StopPointName>Kálvin tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:56:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:56:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01013</StopPointRef>
+              <Order>20</Order>
+              <StopPointName>Astoria M</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:58:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:58:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>007884</StopPointRef>
+              <Order>21</Order>
+              <StopPointName>Deák Ferenc tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:00:00+01:00</AimedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T09:38:45+01:00</RecordedAtTime>
+          <LineRef>1005</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D2023210087</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>100E</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <VehicleRef>482</VehicleRef>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>089411</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Liszt Ferenc Airport 2</StopPointName>
+              <AimedDepartureTime>2026-12-01T08:50:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T08:50:42+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>089515</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Kálvin tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:25:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:26:51+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:25:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:27:13+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>089517</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Astoria M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:27:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:28:07+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:27:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:28:46+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>009309</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Deák Ferenc tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:29:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:29:52+01:00</ExpectedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T10:09:05+01:00</RecordedAtTime>
+          <LineRef>1005</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D2023210088</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>100E</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <VehicleRef>1147</VehicleRef>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>F00950</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Deák Ferenc tér M</StopPointName>
+              <AimedDepartureTime>2026-12-01T09:29:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:28:53+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01007</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Kálvin tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:33:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:34:16+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:33:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:34:47+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>094505</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Liszt Ferenc Airport 2</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:02:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T10:01:24+01:00</ExpectedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T10:21:04+01:00</RecordedAtTime>
+          <LineRef>1005</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D2023210090</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>100E</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <VehicleRef>1147</VehicleRef>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>089411</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Liszt Ferenc Airport 2</StopPointName>
+              <AimedDepartureTime>2026-12-01T10:19:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:19:09+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>089515</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Kálvin tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:48:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T10:48:54+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:48:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:48:54+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>089517</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Astoria M</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:50:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T10:50:54+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:50:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:50:54+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>009309</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Deák Ferenc tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:51:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T10:51:54+01:00</ExpectedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T09:41:19+01:00</RecordedAtTime>
+          <LineRef>1005</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D2023210108</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>100E</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>089411</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Liszt Ferenc Airport 2</StopPointName>
+              <AimedDepartureTime>2026-12-01T10:41:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:41:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>089515</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Kálvin tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:10:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:10:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:10:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:10:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>089517</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Astoria M</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:12:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:12:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:12:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:12:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>009309</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Deák Ferenc tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:13:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:13:00+01:00</ExpectedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T09:49:17+01:00</RecordedAtTime>
+          <LineRef>1005</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D2023210114</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>100E</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>089411</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Liszt Ferenc Airport 2</StopPointName>
+              <AimedDepartureTime>2026-12-01T10:49:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:49:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>089515</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Kálvin tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:18:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:18:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:18:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:18:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>089517</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Astoria M</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:20:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:20:00+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T11:20:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T11:20:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>009309</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Deák Ferenc tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T11:21:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T11:21:00+01:00</ExpectedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T09:32:28+01:00</RecordedAtTime>
+          <LineRef>4780</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D24674660</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>78</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <VehicleRef>4295</VehicleRef>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>F00970</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Kossuth Lajos tér M</StopPointName>
+              <AimedDepartureTime>2026-12-01T09:12:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:12:07+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00939</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Báthory utca / Bajcsy-Zsilinszky út</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:13:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:14:36+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:13:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:14:38+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>009026</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Zichy Jenő utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:14:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:15:38+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:14:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:15:38+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01076</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Opera M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:15:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:16:49+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:15:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:17:06+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01032</StopPointRef>
+              <Order>5</Order>
+              <StopPointName>Akácfa utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:17:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:19:08+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:17:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:19:09+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01036</StopPointRef>
+              <Order>6</Order>
+              <StopPointName>Király utca / Erzsébet körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:18:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:20:01+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:18:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:20:52+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01043</StopPointRef>
+              <Order>7</Order>
+              <StopPointName>Izabella utca / Király utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:19:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:19:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01044</StopPointRef>
+              <Order>8</Order>
+              <StopPointName>Lövölde tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:21:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:21:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01123</StopPointRef>
+              <Order>9</Order>
+              <StopPointName>Bethlen Gábor utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:24:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:24:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01127</StopPointRef>
+              <Order>10</Order>
+              <StopPointName>Bethlen Gábor tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:26:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:26:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01131</StopPointRef>
+              <Order>11</Order>
+              <StopPointName>Keleti pályaudvar M (Garay utca)</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:28:00+01:00</AimedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T09:43:17+01:00</RecordedAtTime>
+          <LineRef>4780</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D24674662</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>78</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <VehicleRef>7344</VehicleRef>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>F00970</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Kossuth Lajos tér M</StopPointName>
+              <AimedDepartureTime>2026-12-01T09:20:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:20:35+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00939</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Báthory utca / Bajcsy-Zsilinszky út</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:21:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:23:29+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:21:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:23:33+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>009026</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Zichy Jenő utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:22:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:24:31+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:22:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:24:31+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01076</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Opera M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:23:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:25:25+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:23:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:25:26+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01032</StopPointRef>
+              <Order>5</Order>
+              <StopPointName>Akácfa utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:25:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:26:41+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:25:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:26:58+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01036</StopPointRef>
+              <Order>6</Order>
+              <StopPointName>Király utca / Erzsébet körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:26:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:27:45+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:26:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:28:03+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01043</StopPointRef>
+              <Order>7</Order>
+              <StopPointName>Izabella utca / Király utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:27:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:27:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01044</StopPointRef>
+              <Order>8</Order>
+              <StopPointName>Lövölde tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:29:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:29:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01123</StopPointRef>
+              <Order>9</Order>
+              <StopPointName>Bethlen Gábor utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:32:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:32:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01127</StopPointRef>
+              <Order>10</Order>
+              <StopPointName>Bethlen Gábor tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:34:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:34:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01131</StopPointRef>
+              <Order>11</Order>
+              <StopPointName>Keleti pályaudvar M (Garay utca)</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:36:00+01:00</AimedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T10:00:33+01:00</RecordedAtTime>
+          <LineRef>4780</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D24674664</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>78</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <VehicleRef>4296</VehicleRef>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>F00970</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Kossuth Lajos tér M</StopPointName>
+              <AimedDepartureTime>2026-12-01T09:29:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:30:44+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00939</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Báthory utca / Bajcsy-Zsilinszky út</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:30:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:32:42+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:30:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:33:08+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>009026</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Zichy Jenő utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:31:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:33:52+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:31:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:33:53+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01076</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Opera M</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:32:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:34:49+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:32:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:35:57+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01032</StopPointRef>
+              <Order>5</Order>
+              <StopPointName>Akácfa utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:34:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:37:34+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:34:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:37:50+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01036</StopPointRef>
+              <Order>6</Order>
+              <StopPointName>Király utca / Erzsébet körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:35:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:38:42+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:35:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:49:00+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01043</StopPointRef>
+              <Order>7</Order>
+              <StopPointName>Izabella utca / Király utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:36:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:36:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01044</StopPointRef>
+              <Order>8</Order>
+              <StopPointName>Lövölde tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:38:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:38:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01123</StopPointRef>
+              <Order>9</Order>
+              <StopPointName>Bethlen Gábor utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:41:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:41:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01127</StopPointRef>
+              <Order>10</Order>
+              <StopPointName>Bethlen Gábor tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:43:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:43:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01131</StopPointRef>
+              <Order>11</Order>
+              <StopPointName>Keleti pályaudvar M (Garay utca)</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:45:00+01:00</AimedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T10:07:02+01:00</RecordedAtTime>
+          <LineRef>4780</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D24674677</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>78</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <VehicleRef>7344</VehicleRef>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>F01131</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Keleti pályaudvar M (Garay utca)</StopPointName>
+              <AimedDepartureTime>2026-12-01T09:52:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:46:38+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01129</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Nefelejcs utca / István utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:53:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:48:06+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:53:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:48:18+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01124</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Nefelejcs utca / Damjanich utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:55:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:49:52+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:55:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:49:54+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01047</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Reformáció park</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:56:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:51:13+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:56:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:51:37+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01045</StopPointRef>
+              <Order>5</Order>
+              <StopPointName>Lövölde tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T09:58:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:53:16+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T09:58:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:53:40+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01041</StopPointRef>
+              <Order>6</Order>
+              <StopPointName>Izabella utca / Király utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:00:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T09:54:33+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:00:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T09:54:56+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01034</StopPointRef>
+              <Order>7</Order>
+              <StopPointName>Király utca / Erzsébet körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:02:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:02:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01033</StopPointRef>
+              <Order>8</Order>
+              <StopPointName>Akácfa utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:03:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:03:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01075</StopPointRef>
+              <Order>9</Order>
+              <StopPointName>Opera M</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:04:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:04:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>009025</StopPointRef>
+              <Order>10</Order>
+              <StopPointName>Zichy Jenő utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:06:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:06:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00938</StopPointRef>
+              <Order>11</Order>
+              <StopPointName>Báthory utca / Bajcsy-Zsilinszky út</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:08:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:08:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00970</StopPointRef>
+              <Order>12</Order>
+              <StopPointName>Kossuth Lajos tér M</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:10:00+01:00</AimedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+        <EstimatedVehicleJourney>
+          <RecordedAtTime>2026-12-01T10:21:03+01:00</RecordedAtTime>
+          <LineRef>4780</LineRef>
+          <DirectionRef>0</DirectionRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-12-01</DataFrameRef>
+            <DatedVehicleJourneyRef>D24674678</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName>78</PublishedLineName>
+          <OperatorRef>BKK</OperatorRef>
+          <Monitored>true</Monitored>
+          <VehicleRef>7344</VehicleRef>
+          <EstimatedCalls>
+            <EstimatedCall>
+              <StopPointRef>F00970</StopPointRef>
+              <Order>1</Order>
+              <StopPointName>Kossuth Lajos tér M</StopPointName>
+              <AimedDepartureTime>2026-12-01T10:12:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:08:26+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F00939</StopPointRef>
+              <Order>2</Order>
+              <StopPointName>Báthory utca / Bajcsy-Zsilinszky út</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:13:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T10:08:26+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:13:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:09:01+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>009026</StopPointRef>
+              <Order>3</Order>
+              <StopPointName>Zichy Jenő utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:14:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T10:10:08+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:14:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:10:08+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01076</StopPointRef>
+              <Order>4</Order>
+              <StopPointName>Opera M</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:15:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T10:11:41+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:15:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:12:11+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01032</StopPointRef>
+              <Order>5</Order>
+              <StopPointName>Akácfa utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:17:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T10:13:22+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:17:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:13:24+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01036</StopPointRef>
+              <Order>6</Order>
+              <StopPointName>Király utca / Erzsébet körút</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:18:00+01:00</AimedArrivalTime>
+              <ExpectedArrivalTime>2026-12-01T10:14:17+01:00</ExpectedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:18:00+01:00</AimedDepartureTime>
+              <ExpectedDepartureTime>2026-12-01T10:15:08+01:00</ExpectedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01043</StopPointRef>
+              <Order>7</Order>
+              <StopPointName>Izabella utca / Király utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:20:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:20:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01044</StopPointRef>
+              <Order>8</Order>
+              <StopPointName>Lövölde tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:22:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:22:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01123</StopPointRef>
+              <Order>9</Order>
+              <StopPointName>Bethlen Gábor utca</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:24:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:24:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01127</StopPointRef>
+              <Order>10</Order>
+              <StopPointName>Bethlen Gábor tér</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:26:00+01:00</AimedArrivalTime>
+              <AimedDepartureTime>2026-12-01T10:26:00+01:00</AimedDepartureTime>
+            </EstimatedCall>
+            <EstimatedCall>
+              <StopPointRef>F01131</StopPointRef>
+              <Order>11</Order>
+              <StopPointName>Keleti pályaudvar M (Garay utca)</StopPointName>
+              <AimedArrivalTime>2026-12-01T10:27:00+01:00</AimedArrivalTime>
+            </EstimatedCall>
+          </EstimatedCalls>
+          <IsCompleteStopSequence>true</IsCompleteStopSequence>
+        </EstimatedVehicleJourney>
+      </EstimatedJourneyVersionFrame>
+    </EstimatedTimetableDelivery>
+  </ServiceDelivery>
+</Siri>
