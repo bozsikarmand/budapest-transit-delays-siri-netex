@@ -175,11 +175,7 @@ def estimated_timetable(
                     _sub(call, "ExpectedArrivalTime", iso(exp))
             if not last:
                 _sub(call, "AimedDepartureTime", iso(aimed_dep))
-                exp = (
-                    _expected(u.departure, aimed_dep)
-                    if u is not None and u.HasField("departure")
-                    else None
-                )
+                exp = _expected(u.departure, aimed_dep) if u is not None and u.HasField("departure") else None
                 if exp is None and u is not None and u.HasField("arrival"):
                     exp = _expected(u.arrival, aimed_dep)
                 if exp is not None:
